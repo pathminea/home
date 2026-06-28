@@ -10,7 +10,8 @@ description = 'elearning-a01-m1'
 
 java {
     toolchain {
-        languageVersion = JavaLanguageVersion.of(25)
+        languageVersion = JavaLanguageVersion.of(21
+        )
     }
 }
 
